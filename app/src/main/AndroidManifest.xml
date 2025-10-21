@@ -18,6 +18,18 @@
         <activity android:name=".HomeActivity"
             android:exported="false" />
 
+        <!-- WaterQuality Activity -->
+        <activity android:name=".WaterQualityActivity" android:exported="false" />
+
+        <!-- UsageTrackerActivity -->
+        <activity android:name=".UsageTrackerActivity" />
+
+        <!-- Maintenance Activity -->
+        <activity android:name=".MaintenanceActivity" android:exported="false" />
+
+        <!-- Report Activity -->
+        <activity android:name=".ReportActivity" android:exported="false" />
+
         <!-- LoginActivity is the launcher -->
         <activity
             android:name=".LoginActivity"
